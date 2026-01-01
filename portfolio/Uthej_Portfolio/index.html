@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UTHEJ_PORTFOLIO</title>
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+     <div class="welcome">
+    Welcome to my portfolio
+  </div>
+
+  <div class="hero">
+    <div id="name-tag">UTHEJ .S</div>
+
+    <img src="uthej pic.jpg" alt="Uthej Photo">
+
+    <div class="smiley">
+      <div class="eyes">
+        <div class="eye"><div class="pupil"></div></div>
+        <div class="eye"><div class="pupil"></div></div>
+      </div>
+      <div class="mouth"></div>
+    </div>
+  </div>
+  <div class="thank-you">
+    Thank you for taking the time to visit my portfolio.
+    I truly appreciate your interest and support.
+  </div>
+  <!-- Glass corner grids -->
+<div class="glass-grid top-left">Links</div>
+<div class="glass-grid top-right">Projects</div>
+<div class="glass-grid bottom-left">About</div>
+<div class="glass-grid bottom-right">Contact</div>
+
+
+<div class="glass-grid top-left" id="links-btn">Links</div>
+
+<!-- Dynamic Links Panel -->
+<div class="glass-grid links-panel hidden" id="links-panel">
+  <a href="https://www.linkedin.com/in/uthej-s/" target="_blank">LinkedIn</a>
+  <a href="https://github.com/uthej15236" target="_blank">GitHub</a>
+   <a href="https://leetcode.com/u/UthejS/" target="_blank">LeetCode</a>
+</div>
+
+<!-- Message near smiley -->
+<div id="links-message" class="links-message hidden">
+  These are my professional links
+</div>
+
+<div class="glass-grid top-right" id="projects-btn">Projects</div>
+<!-- Projects message -->
+<div id="projects-message" class="links-message hidden">
+  Here are some of my key projects
+</div>
+
+<!-- Projects panel -->
+<div class="glass-grid projects-panel hidden" id="projects-panel">
+  <div class="project-item" data-project="clara">CLARA</div>
+  <div class="project-item" data-project="theera">THEERA</div>
+  <div class="project-item" data-project="ai">AI-Powered Search Engine</div>
+</div>
+
+<!-- Project popup -->
+<div class="project-popup hidden" id="project-popup">
+  <div class="popup-content">
+    <span id="popup-close">✕</span>
+    <div id="popup-text"></div>
+  </div>
+</div>
+
+<div class="glass-grid bottom-left" id="about-btn">About</div>
+
+<!-- About message -->
+<div id="about-message" class="links-message hidden">
+  Here's a quick overview about me
+</div>
+
+<!-- About panel -->
+<div class="glass-grid about-panel hidden" id="about-panel">
+  <div class="about-item" data-about="education">Education</div>
+  <div class="about-item" data-about="skills">Skills</div>
+  <div class="about-item" data-about="volunteering">Volunteering</div>
+  <div class="about-item" data-about="languages">Languages</div>
+</div>
+
+<!-- About popup -->
+<div class="project-popup hidden" id="about-popup">
+  <div class="popup-content">
+    <span id="about-popup-close">✕</span>
+    <div id="about-popup-text"></div>
+  </div>
+</div>
+
+<div class="glass-grid bottom-right" id="contact-btn">Contact</div>
+
+<!-- Contact message near smiley -->
+<div id="contact-message" class="links-message hidden">
+  Need to contact me? Here’s how:
+</div>
+
+<!-- Contact panel -->
+<div class="glass-grid contact-panel hidden" id="contact-panel">
+  <div class="contact-item" data-contact="phone">Phone</div>
+  <div class="contact-item" data-contact="email">Email</div>
+  <div class="contact-item" data-contact="linkedin">LinkedIn</div>
+  <div class="contact-item" data-contact="github">GitHub</div>
+  <div class="contact-item" data-contact="leetcode">LeetCode</div>
+</div>
+
+<!-- Contact popup -->
+<div class="project-popup hidden" id="contact-popup">
+  <div class="popup-content">
+    <span id="contact-popup-close">✕</span>
+    <div id="contact-popup-text"></div>
+  </div>
+</div>
+
+
+
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
